@@ -34,7 +34,15 @@ To run this project locally:
 4. Run the app on an Android emulator or a physical device.
 
 ## Screenshots 📸
-*(You can capture screenshots from the app and place them in an `assets/` folder, then update this section!)*
+
+<p align="center">
+  <img src="screenshots/main.jpg" width="200" style="margin: 10px;">
+  <img src="screenshots/login.jpg" width="200" style="margin: 10px;">
+  <img src="screenshots/settings.jpg" width="200" style="margin: 10px;">
+  <img src="screenshots/timebreak.jpg" width="200" style="margin: 10px;">
+  <img src="screenshots/stats.jpg" width="200" style="margin: 10px;">
+  <img src="screenshots/signup.jpg" width="200" style="margin: 10px;">
+</p>
 
 ## License 📜
 This project is open-source and available under the [MIT License](LICENSE).
